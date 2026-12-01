@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-01T03:05:49+00:00",
+  "run_utc": "2026-12-01T10:55:26+00:00",
   "cot": "ok rows=1944",
   "gld_holdings": "ok rows=5541 src=https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&product=gld&lang=en",
   "fed_odds": "ok rows=2750",
