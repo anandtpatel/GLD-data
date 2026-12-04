@@ -1,9 +1,9 @@
 {
-  "run_utc": "2026-12-03T21:33:48+00:00",
+  "run_utc": "2026-12-04T11:04:09+00:00",
   "vgt_prices": "ok rows=2513 src=yahoo last=2026-12-03",
   "peers": "ok rows=39247 tickers=16",
-  "fund_snapshot": "ok rows=10",
-  "top_holdings": "ok rows=100",
-  "cot_nasdaq": "ok rows=1432 last=2026-11-24",
-  "macro": "ok rows=3990 last: VIXCLS=2026-12-03, VXNCLS=2026-12-02, DFII10=2026-12-02, DGS10=2026-12-03, DFF=2026-12-02 | provisional (not yet on FRED): VIXCLS->2026-12-03(yahoo); DGS10->2026-12-03(yahoo) | fallback errors: DFII10/treasury: HTTPError; DGS10/treasury: HTTPError"
+  "fund_snapshot": "ok rows=11",
+  "top_holdings": "ok rows=110",
+  "cot_nasdaq": "FAILED: HTTPError: HTTP Error 500: Server Error",
+  "macro": "ok rows=3990 last: VIXCLS=2026-12-03, VXNCLS=2026-12-03, DFII10=2026-12-03, DGS10=2026-12-03, DFF=2026-12-02 | provisional (not yet on FRED): VIXCLS->2026-12-03(cboe); VXNCLS->2026-12-03(cboe); DFII10->2026-12-03(treasury); DGS10->2026-12-03(treasury)"
 }
