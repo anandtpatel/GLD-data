@@ -1,9 +1,9 @@
 {
-  "run_utc": "2026-12-15T10:19:01+00:00",
-  "vgt_prices": "ok rows=2512 src=yahoo last=2026-12-14",
-  "peers": "ok rows=39239 tickers=16",
+  "run_utc": "2026-12-15T16:03:00+00:00",
+  "vgt_prices": "ok rows=2513 src=yahoo last=2026-12-15",
+  "peers": "ok rows=39255 tickers=16",
   "fund_snapshot": "ok rows=18",
   "top_holdings": "ok rows=180",
   "cot_nasdaq": "ok rows=1434 last=2026-12-08",
-  "macro": "ok rows=3999 last: VIXCLS=2026-12-14, VXNCLS=2026-12-14, DFII10=2026-12-14, DGS10=2026-12-14, DFF=2026-12-11 | provisional (not yet on FRED): VIXCLS->2026-12-14(cboe); VXNCLS->2026-12-14(cboe); DFII10->2026-12-14(treasury); DGS10->2026-12-14(treasury)"
+  "macro": "ok rows=4000 last: VIXCLS=2026-12-15, VXNCLS=2026-12-15, DFII10=2026-12-14, DGS10=2026-12-14, DFF=2026-12-14 | provisional (not yet on FRED): VIXCLS->2026-12-15(yahoo); VXNCLS->2026-12-15(yahoo); DFII10->2026-12-14(treasury); DGS10->2026-12-14(treasury); DFF->2026-12-14(nyfed)"
 }
