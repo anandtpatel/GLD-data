@@ -1,9 +1,9 @@
 {
-  "run_utc": "2026-12-19T01:17:23+00:00",
-  "vgt_prices": "ok rows=2513 src=yahoo last=2026-12-17",
-  "peers": "ok rows=39257 tickers=16",
-  "fund_snapshot": "ok rows=22",
-  "top_holdings": "ok rows=220",
+  "run_utc": "2026-12-21T21:16:57+00:00",
+  "vgt_prices": "ok rows=2512 src=yahoo last=2026-12-21",
+  "peers": "ok rows=39244 tickers=16",
+  "fund_snapshot": "ok rows=23",
+  "top_holdings": "ok rows=230",
   "cot_nasdaq": "ok rows=1436 last=2026-12-16",
-  "macro": "FAILED: HTTPError: HTTP Error 403: Forbidden"
+  "macro": "ok rows=4006 last: VIXCLS=2026-12-21, VXNCLS=2026-12-21, DFII10=2026-12-21, DGS10=2026-12-21, DFF=2026-12-18 | provisional (not yet on FRED): VIXCLS->2026-12-21(yahoo); VXNCLS->2026-12-21(yahoo); DFII10->2026-12-21(treasury); DGS10->2026-12-21(treasury)"
 }
