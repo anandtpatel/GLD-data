@@ -1,9 +1,9 @@
 {
-  "run_utc": "2026-12-22T03:20:32+00:00",
-  "vgt_prices": "ok rows=2512 src=yahoo last=2026-12-21",
-  "peers": "ok rows=39244 tickers=16",
-  "fund_snapshot": "FAILED: RuntimeError: no totalAssets / sharesOutstanding in yfinance info",
-  "top_holdings": "FAILED: HTTPError: HTTP Error 401: ",
+  "run_utc": "2026-12-22T19:36:55+00:00",
+  "vgt_prices": "ok rows=2513 src=yahoo last=2026-12-22",
+  "peers": "ok rows=39260 tickers=16",
+  "fund_snapshot": "ok rows=24",
+  "top_holdings": "ok rows=240",
   "cot_nasdaq": "ok rows=1436 last=2026-12-16",
-  "macro": "ok rows=4006 last: VIXCLS=2026-12-21, VXNCLS=2026-12-21, DFII10=2026-12-21, DGS10=2026-12-21, DFF=2026-12-18 | provisional (not yet on FRED): VIXCLS->2026-12-21(cboe); VXNCLS->2026-12-21(cboe); DFII10->2026-12-21(treasury); DGS10->2026-12-21(treasury)"
+  "macro": "ok rows=4007 last: VIXCLS=2026-12-22, VXNCLS=2026-12-22, DFII10=2026-12-21, DGS10=2026-12-21, DFF=2026-12-21 | provisional (not yet on FRED): VIXCLS->2026-12-22(yahoo); VXNCLS->2026-12-22(yahoo); DFII10->2026-12-21(treasury); DGS10->2026-12-21(treasury); DFF->2026-12-21(nyfed)"
 }
