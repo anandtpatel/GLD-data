@@ -1,7 +1,7 @@
 {
-  "run_utc": "2026-12-31T20:10:10+00:00",
+  "run_utc": "2027-01-01T02:44:06+00:00",
   "cot": "ok rows=1950",
-  "gld_holdings": "ok rows=5562 src=https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&product=gld&lang=en",
-  "fed_odds": "ok rows=8660",
-  "macro": "ok rows=4016"
+  "gld_holdings": "ok rows=5563 src=https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&product=gld&lang=en",
+  "fed_odds": "ok rows=8905",
+  "macro": "ok rows=4017"
 }
